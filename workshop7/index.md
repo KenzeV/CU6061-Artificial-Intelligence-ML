@@ -20,7 +20,7 @@ how your application works.
 
 ## Screenshots
 
-![Project Screenshot](../assets/images/week7.png)
+![Project Screenshot](../assets/images/Week7.png)
 
 ## Application
 
