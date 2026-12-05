@@ -6,7 +6,7 @@ layout: default
 # Week 1 - AI and Intelligent Agents
 ## Lecture Description
 
-
+## Mind Map
 ## Task Description
 
 During this weeks workshop task we we were instructed to build and create a 'Human or AI' Quiz with percentage feedback and a published QR Code/Link
@@ -22,7 +22,7 @@ Once the quiz is completed, a percentage probability to determine if the user is
 
 ## Application
 
-[Launch Application](PASTE_YOUR_APP_LINK_HERE)
+[Launch Application](https://gainful-verify-human-pulse.base44.app/)
 
 ---
 
