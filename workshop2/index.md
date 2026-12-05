@@ -4,6 +4,10 @@ layout: default
 
 # Week 2 - Project Title
 
+## Lecture Description
+
+## Mind Map
+
 ## Task Description
 
 Briefly describe what the workshop asked you
@@ -16,7 +20,7 @@ how your application works.
 
 ## Screenshots
 
-![Project Screenshot](../assets/images/week1.png)
+![Project Screenshot](../assets/images/week2.png)
 
 ## Application
 
