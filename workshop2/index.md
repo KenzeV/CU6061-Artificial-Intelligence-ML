@@ -18,8 +18,11 @@ I created a Stalker experiment using PEAS. The user must survive and evade an en
 My prompted application applies PEAS as below:
 
 Performance measure: Catching the player
+
 Environment: 2D game world
+
 Actuators: Movement and ability to pursue player
+
 Sensors: To detect the player
 
 ## Screenshots
