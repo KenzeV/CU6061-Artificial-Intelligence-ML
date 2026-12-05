@@ -4,9 +4,14 @@ layout: default
 ---
 
 # Lecture Week 1 - AI and Intelligent Agents
+
 ## Lecture Description
 
+This lecture introduced and explained the definition of artificial intelligence, the turing test and intelligent agents.
+It explored how agents can perceive their environment through sensors and actuators, and how success for an agent depends on a defined performance measure.
+
 ## Mind Map
+TBC
 ## Task Description
 
 During this weeks workshop task we we were instructed to build and create a 'Human or AI' Quiz with percentage feedback and a published QR Code/Link
