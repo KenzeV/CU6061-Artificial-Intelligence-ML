@@ -2,6 +2,8 @@
 # Lecture Week 3 - Project Title
 ---
 ## Lecture Description
+This lecture explored how agents use goals and search algorithms to find solutions.
+It examined how problems can be represented using states and available actions, and how certain search approaches affect efficiency and the routes an agent may select
 
 ## Mind Map
 
