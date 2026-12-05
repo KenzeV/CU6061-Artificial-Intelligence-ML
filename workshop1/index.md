@@ -3,7 +3,7 @@
 layout: default
 ---
 
-# Week 1 - AI and Intelligent Agents
+# Lecture Week 1 - AI and Intelligent Agents
 ## Lecture Description
 
 ## Mind Map
