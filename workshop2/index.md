@@ -1,5 +1,5 @@
 ---
-# Lecture Week 2 - Project Title
+# Lecture Week 2 - Agent design and Behavior trees
 ---
 ## Lecture Description
 This lecture explored agent design using PEAS: Performance measure, Environment, Actuators and Sensors.
@@ -31,7 +31,7 @@ Sensors: To detect the player
 
 ## Application
 
-[Launch Application](PASTE_YOUR_APP_LINK_HERE)
+[Launch Application](https://peas-stalker-evasion.ai.studio/)
 
 ---
 
