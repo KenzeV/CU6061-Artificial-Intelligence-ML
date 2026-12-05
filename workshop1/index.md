@@ -4,16 +4,17 @@ layout: default
 ---
 
 # Week 1 - AI and Intelligent Agents
+## Lecture Description
+
 
 ## Task Description
 
-Briefly describe what the workshop asked you
-to do and which AI concepts were explored.
+During this weeks workshop task we we were instructed to build and create a 'Human or AI' Quiz with percentage feedback and a published QR Code/Link
 
 ## My Implementation
 
-Briefly explain what you created and
-how your application works.
+Using Base 44 I created a Humanity Checking quiz with 10 questions for the user to answer.
+Once the quiz is completed, a percentage probability to determine if the user is human is displayed.
 
 ## Screenshots
 
