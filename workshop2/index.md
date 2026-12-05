@@ -9,12 +9,18 @@ It also examined environment properties, finite-state machines and behavior tree
 
 ## Task Description
 
-We were asked to build an enemy agent, define its PEAS description and create a s
+We were asked to build an enemy agent, define its PEAS description and create a state transition table. 
+We then extended its behavior using a behavior tree and additional variables, comparing this approach with a finite-state machine.
 
 ## My Implementation
 
-Briefly explain what you created and
-how your application works.
+I created a Stalker experiment using PEAS. The user must survive and evade an enemy agent.
+My prompted application applies PEAS as below:
+
+Performance measure: Catching the player
+Environment: 2D game world
+Actuators: Movement and ability to pursue player
+Sensors: To detect the player
 
 ## Screenshots
 
