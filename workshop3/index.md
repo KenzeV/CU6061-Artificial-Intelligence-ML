@@ -14,8 +14,11 @@ We then enhanced the environment with features such as moving targets, obstacles
 
 ## My Implementation
 
-Briefly explain what you created and
-how your application works.
+I created a Tactical Maze and Algorithm Arena application to compare DFS, BFS and A* Algorithms through a visual search demonstration.
+
+It also included a 4 agent squad navigating connected zones using waypoints with moving targets and a hazard blocking a central bottleneck.
+
+The user can assign squad goals, change agent strategies and adjust the simulation speed to observe how agents choose between waiting and taking an alternate route.
 
 ## Screenshots
 
