@@ -3,14 +3,14 @@
 ---
 ## Lecture Description
 This lecture explored how agents use goals and search algorithms to find solutions.
-It examined how problems can be represented using states and available actions, and how certain search approaches affect efficiency and the routes an agent may select
+It examined how problems can be represented using states and available actions, and how certain search approaches affect efficiency and the routes an agent may select.
 
 ## Mind Map
-
+TBC
 ## Task Description
 
-Briefly describe what the workshop asked you
-to do and which AI concepts were explored.
+We were asked to create a grid mase and compare different search algorithms, showing their movement and timing their progress.
+We then enhanced the environment with features such as moving targets, obstacles, waypoints, and multiple agents.
 
 ## My Implementation
 
