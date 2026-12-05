@@ -2,7 +2,7 @@
 layout: default
 ---
 
-# Week 2 - Project Title
+# Lecture Week 2 - Project Title
 
 ## Lecture Description
 
