@@ -3,7 +3,7 @@
 layout: default
 ---
 
-# Week 1 - Project Title
+# Week 1 - AI and Intelligent Agents
 
 ## Task Description
 
