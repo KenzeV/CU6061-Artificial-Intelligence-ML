@@ -1,9 +1,6 @@
 ---
-layout: default
----
-
 # Lecture Week 3 - Project Title
-
+---
 ## Lecture Description
 
 ## Mind Map
