@@ -1,5 +1,5 @@
 ---
-# Lecture Week 3 - Project Title
+# Lecture Week 3 - Search and Pathfinding
 ---
 ## Lecture Description
 This lecture explored how agents use goals and search algorithms to find solutions.
@@ -23,7 +23,7 @@ how your application works.
 
 ## Application
 
-[Launch Application](PASTE_YOUR_APP_LINK_HERE)
+[Launch Application](https://maze-algorithm-lecture-week3.ai.studio)
 
 ---
 
