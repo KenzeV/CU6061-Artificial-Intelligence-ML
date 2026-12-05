@@ -18,7 +18,7 @@ Once the quiz is completed, a percentage probability to determine if the user is
 
 ## Screenshots
 
-![Project Screenshot](../assets/images/week1.png)
+![Project Screenshot](../assets/images/Week1.png)
 
 ## Application
 
