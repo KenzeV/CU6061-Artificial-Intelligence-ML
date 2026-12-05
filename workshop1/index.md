@@ -1,10 +1,7 @@
 
----
-layout: default
----
 
 # Lecture Week 1 - AI and Intelligent Agents
-
+---
 ## Lecture Description
 
 This lecture introduced and explained the definition of artificial intelligence, the turing test and intelligent agents.
