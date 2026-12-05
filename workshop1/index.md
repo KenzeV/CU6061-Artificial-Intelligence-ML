@@ -1,5 +1,5 @@
 
-
+---
 # Lecture Week 1 - AI and Intelligent Agents
 ---
 ## Lecture Description
